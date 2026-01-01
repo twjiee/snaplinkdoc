@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnapLink - Privacy Policy</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #4285f4;
+            border-bottom: 2px solid #4285f4;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #1a73e8;
+            margin-top: 30px;
+        }
+        h3 {
+            color: #555;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f5f5f5;
+        }
+        code {
+            background-color: #f5f5f5;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+        .last-updated {
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy for SnapLink</h1>
+    <p class="last-updated"><strong>Last Updated: January 1, 2026</strong></p>
+
+    <h2>Overview</h2>
+    <p>SnapLink ("the Extension") is a browser extension that allows users to capture screenshots and upload them to cloud storage. We are committed to protecting your privacy and being transparent about our data practices.</p>
+
+    <h2>Data Collection</h2>
+    
+    <h3>What We Collect</h3>
+    <ol>
+        <li>
+            <strong>Device Identifier</strong>: A randomly generated, anonymous identifier stored locally on your device to track usage statistics. This ID:
+            <ul>
+                <li>Is generated locally and never linked to your personal identity</li>
+                <li>Format: <code>dev_[timestamp]_[random string]</code></li>
+                <li>Cannot be used to identify you personally</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Usage Statistics</strong>: We collect anonymous usage data including:
+            <ul>
+                <li>Number of screenshots uploaded</li>
+                <li>Total data size uploaded</li>
+                <li>Timestamps of usage (for monthly quota tracking)</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Screenshot Content</strong>: Screenshots you capture are:
+            <ul>
+                <li>Uploaded to our cloud storage (Cloudflare R2)</li>
+                <li>Accessible via the URL provided to you</li>
+                <li>Not analyzed, processed, or viewed by us</li>
+            </ul>
+        </li>
+    </ol>
+
+    <h3>What We Do NOT Collect</h3>
+    <ul>
+        <li>Personal information (name, email, address)</li>
+        <li>Browsing history</li>
+        <li>Cookies or tracking data from websites you visit</li>
+        <li>Any data from pages you do not screenshot</li>
+    </ul>
+
+    <h2>Data Storage</h2>
+    <ul>
+        <li><strong>Local Storage</strong>: Your device ID and preferences are stored locally in your browser using Chrome's storage API</li>
+        <li><strong>Cloud Storage</strong>: Uploaded screenshots are stored on Cloudflare R2 servers</li>
+        <li><strong>Statistics Database</strong>: Anonymous usage statistics are stored in Cloudflare D1 database</li>
+    </ul>
+
+    <h2>Data Usage</h2>
+    <p>We use collected data solely for:</p>
+    <ul>
+        <li>Providing the screenshot upload service</li>
+        <li>Enforcing usage quotas (monthly upload limits)</li>
+        <li>Improving our service through anonymous analytics</li>
+    </ul>
+
+    <h2>Data Sharing</h2>
+    <p>We do NOT:</p>
+    <ul>
+        <li>Sell your data to third parties</li>
+        <li>Share your data with advertisers</li>
+        <li>Use your data for marketing purposes</li>
+    </ul>
+
+    <h2>Data Retention</h2>
+    <ul>
+        <li><strong>Screenshots</strong>: Stored indefinitely unless manually deleted</li>
+        <li><strong>Usage Statistics</strong>: Retained for service operation and may be aggregated for analytics</li>
+        <li><strong>Device ID</strong>: Stored locally until you uninstall the extension</li>
+    </ul>
+
+    <h2>Your Rights</h2>
+    <p>You can:</p>
+    <ul>
+        <li>Uninstall the extension at any time to stop all data collection</li>
+        <li>Clear local storage through Chrome's settings</li>
+        <li>Request deletion of your uploaded content by contacting us</li>
+    </ul>
+
+    <h2>Security</h2>
+    <ul>
+        <li>All data transmission uses HTTPS encryption</li>
+        <li>Cloud storage is protected by Cloudflare's security infrastructure</li>
+        <li>No sensitive credentials are stored in the extension</li>
+    </ul>
+
+    <h2>Children's Privacy</h2>
+    <p>This extension is not intended for children under 13. We do not knowingly collect data from children.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>We may update this privacy policy from time to time. We will notify users of any significant changes through the extension or our website.</p>
+
+    <h2>Contact</h2>
+    <p>If you have questions about this privacy policy, please contact us via GitHub.</p>
+
+    <h2>Permissions Explained</h2>
+    <p>The extension requests the following permissions:</p>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Permission</th>
+                <th>Why We Need It</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>activeTab</code></td>
+                <td>To capture screenshots of the current tab</td>
+            </tr>
+            <tr>
+                <td><code>storage</code></td>
+                <td>To save your preferences and device ID locally</td>
+            </tr>
+            <tr>
+                <td><code>notifications</code></td>
+                <td>To notify you when uploads complete</td>
+            </tr>
+            <tr>
+                <td><code>scripting</code></td>
+                <td>To inject the screenshot selection interface</td>
+            </tr>
+            <tr>
+                <td><code>clipboardWrite</code></td>
+                <td>To copy the image URL to your clipboard</td>
+            </tr>
+            <tr>
+                <td><code>&lt;all_urls&gt;</code></td>
+                <td>To capture screenshots on any webpage</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+    <p><em>By using SnapLink, you agree to this privacy policy.</em></p>
+</body>
+</html>
